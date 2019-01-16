@@ -1,4 +1,4 @@
-接口定义 URL GET /trafficStatistics/OneMonth
+接口定义 URL GET /queryVisitors/queryOneMonthVisitors
 
 返回值举例 {
 
