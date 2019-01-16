@@ -1,6 +1,6 @@
 接口定义
 URL
-GET /trafficStatistics/today
+GET /queryVisitors/queryTodayVisitors
 
 返回值举例
 {
