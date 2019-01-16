@@ -1,12 +1,9 @@
 接口定义
-
 URL
 GET /trafficStatistics/today
 
 返回值举例
-
 {
-
   "code": 200,
   "success": true,
   "message": "操作成功",
