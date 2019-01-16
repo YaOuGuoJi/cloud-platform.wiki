@@ -1,4 +1,4 @@
-接口定义 URL GET /trafficStatistics/sevenDays
+接口定义 URL GET /queryVisitors/querySevenDaysVisitors
 
 返回值举例 {
   "code": 200,
